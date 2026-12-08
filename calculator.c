@@ -20,7 +20,12 @@ int main() {
             result = A * B;
             break;
         case '/':
-            result = A / B;
+            if (B == 0) {
+                printf("You cannot divide by zero!/n");
+            }
+            else {
+                result = A / B;
+            }
             break;
         default:
             printf("Invalid operator!");
